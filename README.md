@@ -1,2 +1,2 @@
 # Cache-Finder-Game
-Test Game for Geocaching
+An HTML browser video game that will hopefully be the site of a geocaching puzzle!

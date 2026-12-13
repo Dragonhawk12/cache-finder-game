@@ -1,7 +1,21 @@
 body {
-    background-image: url('https://wallpapers.com/images/featured/forest-desktop-xcetc4lf7kad6o5x.jpg');
+    background-image: url('https://wallpapers.com/images/featured/forest-desktop-xcetc4lf7kad6o5x.jpg'); 
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
+}
+.title1 {
+    background-color: white;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    text-align: center;
+    color:Black;
+}
+
+.game1 {
+    text-align: left;
+    color:white;
 }

@@ -4,7 +4,21 @@
         <link rel="stylesheet" href="style.css">
         <script src="script.js" defer></script>
     </head>
-    <body onload="loadCache()">
-        <img id="cache" height="30px" onclick="moveCache()" style="position: fixed; top: x + px, right: y + px"/>
-        </body>
+<!--Title Screen-->
+<div id="title">
+    <div class="title1">
+        <!--Add credits and stuff to here-->
+        <h1>Cache Finder!</h1>
+        <button id="startButton" onclick="showScreen('game1')">Start Game</button>
+    </div>
+</div>
+
+<!--Game-->
+<div id="game1" style="display: none;">
+    <div class="game1">
+        <body onload="loadCache()">
+        <h1>Level 1: Bison Tube</h1>
+        <img id="cache" height="50px" onclick="nextStage()" style="position: fixed; top: x + px, right: y + px"/>
+    </div>
+</div>
 </html>
