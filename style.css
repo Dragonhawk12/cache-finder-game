@@ -1,10 +1,4 @@
-body {
-    background-image: url('https://wallpapers.com/images/featured/forest-desktop-xcetc4lf7kad6o5x.jpg'); 
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
-}
+
 .title1 {
     background-color: white;
     background-size: cover;
@@ -16,6 +10,34 @@ body {
 }
 
 .game1 {
+    background-image: url('https://wallpapers.com/images/featured/forest-desktop-xcetc4lf7kad6o5x.jpg'); 
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: left;
+    color:white;
+}
+
+.game2 {
+    background-image: url('https://earthjustice.org/wp-content/uploads/2024/09/old-growth-02.jpg'); 
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: left;
+    color:white;
+}
+
+.game3 {
+    background-image: url('https://images.wallpaperscraft.com/image/single/forest_path_fern_183327_3840x2160.jpg'); 
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
     text-align: left;
     color:white;
 }

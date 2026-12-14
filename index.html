@@ -4,6 +4,7 @@
         <link rel="stylesheet" href="style.css">
         <script src="script.js" defer></script>
     </head>
+
 <!--Title Screen-->
 <div id="title">
     <div class="title1">
@@ -16,9 +17,25 @@
 <!--Game-->
 <div id="game1" style="display: none;">
     <div class="game1">
-        <body onload="loadCache()">
+        <body onload="loadCache1()">
         <h1>Level 1: Bison Tube</h1>
-        <img id="cache" height="50px" onclick="nextStage()" style="position: fixed; top: x + px, right: y + px"/>
+        <img id="cache" background-image='https://wallpapers.com/images/featured/forest-desktop-xcetc4lf7kad6o5x.jpg' height="50px" onclick="nextStage1()" style="position: absolute; top: x + px, right: y + px"/>
+    </div>
+</div>
+
+<div id="game2" style="display: none;">
+    <div class="game2">
+        <body onload="loadCache2()">
+        <h1>Level 2: Ammo Can</h1>
+        <img src="https://tripo-public.tripo3d.ai/studio/project/23b20037-0ab8-41b4-80c9-536760f86a4f/olive-green-military-ammo-box-with-metal-latch-and-carrying-handle.webp" height="50px" onclick="nextStage2()" style="position: fixed; top: 400px; right: 1250px;"/>
+    </div>
+</div>
+
+<div id="game3" style="display: none;">
+    <div class="game3">
+        <body onload="loadCache3()">
+        <h1>Level 3: Bird House</h1>
+        <img src="https://www.barnsintobirdhouses.com/wp-content/uploads/2016/11/Tudor-birdhouse-hero-shot-1.png" height="50px" onclick="nextStage3()" style="position: fixed; top: 400px; right: 100px;"/>
     </div>
 </div>
 </html>
