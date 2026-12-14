@@ -41,3 +41,14 @@
     text-align: left;
     color:white;
 }
+
+.gameBird {
+    background-image: url('https://preview.redd.it/expanding-forest-v0-qt3t0f684dub1.jpeg?width=2532&format=pjpg&auto=webp&s=0e9a92257619a6f8ff778865e2644de5d38b4e15'); 
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: left;
+    color:aliceblue;
+}
