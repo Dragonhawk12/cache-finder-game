@@ -1,6 +1,8 @@
 # Cache-Finder-Game
-An HTML browser video game that will hopefully be the site of a geocaching puzzle! The game is still being developed, I just have to ship it out or else all my terra plants will die :(. There are only three levels, and level three doesn't move on to another stage. The game is also very jank. I still have to fix the bug where some images load before the backgrounds. 
+To play, go to dragonhawk12.github.io/cache-finder-game. In each stage, you must find the hidden geocache somewhere on the background, Once you find it, click on it and it will take you to the next level. There are some kinks I need to work out,. like the bug where the image loads before the background.
 
-To run, go to dragonhawk12.github.io/cache-finder-game. The name of the game is to find each geocache on each stage. The header at the top will tell you what you're looking for. Once you find it, click on it and it will take you to the next level. Game works better on a desktop, but it might be able to function on a phone. 
+A game that will hopefully be the site of a geocaching puzzle! What's geocaching? In short, it's a worldwide treasure hunting game where participants go outside to find hidden containers, known as geocaches, log their name in the cache's logbook, rehide it, and log their find online. A geocaching puzzle requires you to solve a puzzle (or in this case, play a simple game) to obtain the coordinates to the geocache. Note that this game is still being developed, and there is no ending yet. I'm working on it though!!!
+
+Made through Hack Code Spaces and uploading the code to github. This game was originally a byproduct of a Hack Club Workshop guide, but I redesigned it to make this. Yippie!
 
 <img scr='https://i.imgur.com/RONPybK.png' />
