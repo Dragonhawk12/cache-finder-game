@@ -69,23 +69,6 @@
     right: 80%;
 }
 
-.game3 {
-    background-image: url('https://as1.ftcdn.net/jpg/01/29/33/52/1000_F_129335255_fD515lLtulmscVbbSc7soSInz1UcpZnK.jpg'); 
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
-    min-height: 100vh;
-    text-align: left;
-    color:rgb(190, 214, 235);
-}
-
-.gamePosition3 {
-    position: absolute;
-    top: 90%;
-    right: 30%;
-}
-
 .game4 {
     background-image: url(https://as1.ftcdn.net/jpg/01/29/33/52/1000_F_129335255_fD515lLtulmscVbbSc7soSInz1UcpZnK.jpg);
     background-repeat: no-repeat;
