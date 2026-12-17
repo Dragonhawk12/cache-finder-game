@@ -1,12 +1,25 @@
 
+
 .title1 {
-    background-color: white;
+    background-color: honeydew;
     background-size: cover;
     background-attachment: fixed;
     background-repeat: no-repeat;
     min-height: 100vh;
     text-align: center;
     color:Black;
+}
+
+.hackClub {
+    text-align: right;
+    color: black;
+}
+
+.ratPosition {
+    position: fixed; 
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000; 
 }
 
 .game1 {
@@ -20,10 +33,149 @@
     color:white;
 }
 
+.gamePosition1 {
+    position: absolute; 
+    top: 70%;
+    bottom: 10%;
+    right: 15%;
+}
+
+.game2 {
+    background-image: url('https://4kwallpapers.com/images/wallpapers/autumn-forest-woods-trees-fall-seasons-colourful-foliage-2560x1440-5691.jpg'); 
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: left;
+    color:aliceblue;
+}
+
+.gameBird {
+    background-image: url('https://preview.redd.it/expanding-forest-v0-qt3t0f684dub1.jpeg?width=2532&format=pjpg&auto=webp&s=0e9a92257619a6f8ff778865e2644de5d38b4e15'); 
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: left;
+    color:aliceblue;
+}
+
+.gamePosition2 {
+    position: absolute; 
+    top: 70%;
+    bottom: 10%;
+    right: 80%;
+}
+
+.game3 {
+    background-image: url('https://as1.ftcdn.net/jpg/01/29/33/52/1000_F_129335255_fD515lLtulmscVbbSc7soSInz1UcpZnK.jpg'); 
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: left;
+    color:rgb(190, 214, 235);
+}
+
+.gamePosition3 {
+    position: absolute;
+    top: 90%;
+    right: 30%;
+}
+
+.game4 {
+    background-image: url(https://as1.ftcdn.net/jpg/01/29/33/52/1000_F_129335255_fD515lLtulmscVbbSc7soSInz1UcpZnK.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: left;
+    color:aliceblue;
+}
+
+.gamePosition4 {
+    position: absolute;
+    top: 10%;
+    left: 20%
+}
+
+.game5 {
+    background-image: url(https://wallpaperswide.com/download/autumn_forest_3-wallpaper-1280x720.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: left;
+    color: aliceblue;
+}
+
+.gamePosition5 {
+    position: absolute;
+    top: 30%;
+    right: 20%;
+}
+
+.game6 {
+    background-image: url(https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Beech_forest_Molla%2C_Sweden_-_2021.jpg/960px-Beech_forest_Molla%2C_Sweden_-_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20210831181322);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: left;
+    color: aliceBlue;
+}
+
+.gamePosition6 {
+    position: absolute;
+    bottom: 10%;
+    left: 20%;
+}
+
+.game7 {
+    background-image: url(https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Beech_and_ferns_in_Gullmarsskogen.jpg/960px-Beech_and_ferns_in_Gullmarsskogen.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20170628121827);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: left;
+    color: aliceBlue;
+}
+
+.gamePosition7 {
+    position: absolute;
+    top: 15%;
+    right: 60%;
+}
+
+.game10 {
+    background-image: url(https://www.arizonahighways.com/sites/default/files/2025-09/1025_Golden.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: left;
+    color: rgb(0, 0, 0)
+}
+
+.gamePosition10 {
+    position: absolute;
+    bottom: 40%;
+    right: 20%;
+}
+/* https://as1.ftcdn.net/jpg/01/29/33/52/1000_F_129335255_fD515lLtulmscVbbSc7soSInz1UcpZnK.jpg
 .game2 {
     background-image: url('https://earthjustice.org/wp-content/uploads/2024/09/old-growth-02.jpg'); 
     background-repeat: no-repeat;
     background-size: cover;
+    background-position: center center;
     background-position: center;
     background-attachment: fixed;
     min-height: 100vh;
@@ -42,7 +194,7 @@
     color:white;
 }
 
-.game4 {
+.gameBird {
     background-image: url('https://preview.redd.it/expanding-forest-v0-qt3t0f684dub1.jpeg?width=2532&format=pjpg&auto=webp&s=0e9a92257619a6f8ff778865e2644de5d38b4e15'); 
     background-repeat: no-repeat;
     background-size: cover;
@@ -51,4 +203,15 @@
     min-height: 100vh;
     text-align: left;
     color:aliceblue;
+}
+
+.game5 {
+    background-image: url('https://images.pexels.com/photos/355321/pexels-photo-355321.jpeg?cs=srgb&dl=pexels-pixabay-355321.jpg&fm=jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: left;
+    color: aliceblue;
 }

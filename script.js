@@ -5,18 +5,11 @@
 function loadCache1() {
     document.getElementById('cache').src = 'https://spacecoastgeostore.com/cdn/shop/files/1000016402-removebg-preview_600x600.png?v=1712782740'
     var picture = document.getElementById('cache')
-      var x = Math.floor(Math.random()*900);
-      var y = Math.floor(Math.random()*1800);
-      picture.style.top = x + 'px';
-      picture.style.left = y + 'px';
-  }
-
-  function loadCache2() {
-    document.getElementById('cache').src = 'https://spacecoastgeostore.com/cdn/shop/files/1000016402-removebg-preview_600x600.png?v=1712782740'
   }
 
   function loadCache3() {
-    document.getElementById('cache3').src = 'https://www.barnsintobirdhouses.com/wp-content/uploads/2016/11/Tudor-birdhouse-hero-shot-1.png';
+    document.getElementById('cache3').src = 'https://media.printables.com/media/prints/ff1e753e-2c36-4f06-8194-13823d33a81b/previews/thumbs/inside/1280x960/png/82609aa4-a480-451c-af46-ae98c9592eec.webp'
+    var picture = document.getElementById('cache3')
   }
 
 function showScreen(screenId) {
@@ -25,9 +18,19 @@ function showScreen(screenId) {
     document.getElementById('game1').style.display = 'none';
     document.getElementById('game2').style.display = 'none';
     document.getElementById('game3').style.display = 'none';
+    document.getElementById('game4').style.display = 'none';
+    document.getElementById('game5').style.display = 'none';
+    document.getElementById('game6').style.display = 'none';
     // Show the selected screen
     document.getElementById(screenId).style.display = 'block';
   }
+
+  function loadPlease() {
+    window.addEventListener('load', () => {
+      document.getElementById('game1').classList.add('loaded');
+    });
+  }
+  
 
   //Stage 1 - 2
 function nextStage1() {
@@ -45,7 +48,7 @@ function nextStage1() {
 
   //Stage 3 - 4
   function nextStage3() {
-  alert('You found it! Wait... are there more birds?!');
+  alert('You found it! Go on to the next!');
 
   showScreen('game4');
   }
@@ -57,4 +60,23 @@ function nextStage1() {
   showScreen('game5');
   }
 
-  //test
+  //Stage 5 - 6
+  function nextStage5 () {
+    alert('You found it! Go on to the next!')
+
+    showScreen('game6');
+  }
+
+  //Stage 6 - 7
+  function nextStage6 () {
+    alert('You found it! Go on to the next!')
+
+    showScreen('game7');
+  }
+
+  //Stage 7 - 8
+  function nextStage7 () {
+    alert("You found it! Go on to the next!")
+
+    //showScreen('game8');
+  }
