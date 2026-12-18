@@ -11,4 +11,4 @@ This is a game that will hopefully be the site of a geocaching puzzle. What's ge
 ## Other stuff
 Made through Hack Code Spaces and *manually* uploading the code to github because for some reason they didn't connect with each other. This game was originally a byproduct of a Hack Club Workshop guide, but I redesigned it to make this. I also shipped this through various Hack Club programs, like Terra or possibly Hack Club Embassy. 
 
-![Screenshot of the game](https://i.imgur.com/RONPybK.png)
+![Screenshot of the game](https://i.imgur.com/rNE43rI.png)
