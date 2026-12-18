@@ -22,6 +22,16 @@
     z-index: 1000; 
 }
 
+.preface {
+    background-color: honeydew;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    text-align: center;
+    color: Black;
+}
+
 .game1 {
     background-image: url('https://wallpapers.com/images/featured/forest-desktop-xcetc4lf7kad6o5x.jpg'); 
     background-repeat: no-repeat;
@@ -34,7 +44,7 @@
 }
 
 .gamePosition1 {
-    position: absolute; 
+    position: fixed;
     top: 70%;
     bottom: 10%;
     right: 15%;
@@ -52,7 +62,7 @@
 }
 
 .gamePosition2 {
-    position: absolute; 
+    position: fixed; 
     top: 70%;
     bottom: 10%;
     right: 80%;
@@ -70,7 +80,7 @@
 }
 
 .gamePosition3 {
-    position: absolute;
+    position: fixed;
     top: 90%;
     right: 30%;
 }
@@ -87,7 +97,7 @@
 }
 
 .gamePosition4 {
-    position: absolute;
+    position: fixed;
     top: 10%;
     left: 20%
 }
@@ -104,11 +114,12 @@
 }
 
 .gamePosition5 {
-    position: absolute;
+    position: fixed;
     top: 30%;
     right: 20%;
 }
 
+/* Vitaly Repin, CC BY-SA 4.0, Wikimedia Commons */
 .game6 {
     background-image: url(https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Beech_forest_Molla%2C_Sweden_-_2021.jpg/960px-Beech_forest_Molla%2C_Sweden_-_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20210831181322);
     background-repeat: no-repeat;
@@ -121,7 +132,7 @@
 }
 
 .gamePosition6 {
-    position: absolute;
+    position: fixed;
     bottom: 10%;
     left: 20%;
 }
@@ -138,9 +149,43 @@
 }
 
 .gamePosition7 {
-    position: absolute;
+    position: fixed;
     top: 15%;
     right: 60%;
+}
+
+.game8 {
+    background-image: url(https://foodtank.com/wp-content/uploads/2015/09/agroforestry-FAO.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: left;
+    color: aliceBlue;
+}
+
+.gamePosition8 {
+    position: fixed;
+    bottom: 25%;
+    right: 30%;
+}
+
+.game9 {
+    background-image: url(https://cdn.pixabay.com/photo/2021/11/22/16/46/nature-6816877_1280.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: left;
+    color: aliceBlue;
+}
+
+.gamePosition9 {
+    position: fixed;
+    bottom: 35%;
+    left: 10%;
 }
 
 .game10 {
@@ -155,52 +200,7 @@
 }
 
 .gamePosition10 {
-    position: absolute;
+    position: fixed;
     bottom: 40%;
     right: 20%;
-}
-/* https://as1.ftcdn.net/jpg/01/29/33/52/1000_F_129335255_fD515lLtulmscVbbSc7soSInz1UcpZnK.jpg
-.game2 {
-    background-image: url('https://earthjustice.org/wp-content/uploads/2024/09/old-growth-02.jpg'); 
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center center;
-    background-position: center;
-    background-attachment: fixed;
-    min-height: 100vh;
-    text-align: left;
-    color:white;
-}
-
-.game3 {
-    background-image: url('https://images.wallpaperscraft.com/image/single/forest_path_fern_183327_3840x2160.jpg'); 
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
-    min-height: 100vh;
-    text-align: left;
-    color:white;
-}
-
-.gameBird {
-    background-image: url('https://preview.redd.it/expanding-forest-v0-qt3t0f684dub1.jpeg?width=2532&format=pjpg&auto=webp&s=0e9a92257619a6f8ff778865e2644de5d38b4e15'); 
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
-    min-height: 100vh;
-    text-align: left;
-    color:aliceblue;
-}
-
-.game5 {
-    background-image: url('https://images.pexels.com/photos/355321/pexels-photo-355321.jpeg?cs=srgb&dl=pexels-pixabay-355321.jpg&fm=jpg');
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
-    min-height: 100vh;
-    text-align: left;
-    color: aliceblue;
 }

@@ -1,7 +1,4 @@
-    // Green dot: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz6dXsjq6jt53Yw125_-KC30xT_XKFKWlQ9XBKYn1Cow&s=10
-    //Ammo can: https://tripo-public.tripo3d.ai/studio/project/23b20037-0ab8-41b4-80c9-536760f86a4f/olive-green-military-ammo-box-with-metal-latch-and-carrying-handle.webp
-    //Bison tube: https://spacecoastgeostore.com/cdn/shop/files/1000016402-removebg-preview_600x600.png?v=1712782740
-    // Birdhouse: https://www.barnsintobirdhouses.com/wp-content/uploads/2016/11/Tudor-birdhouse-hero-shot-1.png
+//Oh... You're still trying to find the coordinates? This page may contain them. This is your last chance to turn back! Don't say I didn't warn you...
 function loadCache1() {
     document.getElementById('cache').src = 'https://spacecoastgeostore.com/cdn/shop/files/1000016402-removebg-preview_600x600.png?v=1712782740'
     var picture = document.getElementById('cache')
@@ -15,12 +12,16 @@ function loadCache1() {
 function showScreen(screenId) {
     // Hide all screens
     document.getElementById('title').style.display = 'none';
+    document.getElementById('preface').style.display = 'none';
     document.getElementById('game1').style.display = 'none';
     document.getElementById('game2').style.display = 'none';
     document.getElementById('game3').style.display = 'none';
     document.getElementById('game4').style.display = 'none';
     document.getElementById('game5').style.display = 'none';
     document.getElementById('game6').style.display = 'none';
+    document.getElementById('game7').style.display = 'none';
+    document.getElementById('game8').style.display = 'none';
+    document.getElementById('game9').style.display = 'none';
     // Show the selected screen
     document.getElementById(screenId).style.display = 'block';
   }
@@ -78,5 +79,24 @@ function nextStage1() {
   function nextStage7 () {
     alert("You found it! Go on to the next!")
 
-    //showScreen('game8');
+    showScreen('game8');
+  }
+  //Stage 8 - 9
+  function nextStage8 () {
+    alert("You found it! Go on to the next!")
+
+    showScreen('game9');
+  }
+
+  //Stage 9 - 10
+  function nextStage9 () {
+    alert('You found it! Go on to the next!')
+
+    showScreen('game10');
+  }
+
+  function nextStage10 () {
+    alert('You found your final cache!')
+
+    //showScreen('finalPage');
   }

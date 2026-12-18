@@ -1,5 +1,7 @@
 <!DOCTYPE html>
 <html>
+    <!--WARNING! SOURCE CODE MAY CONTAIN SPOILERS! - I see you're snooping around in the source code, hmm? Your sneakiness and enthusiasm is sweet, but I encourage you to go through the game and get the coordinates authentically (I'm looking at you, people who upload puzzle spoilers to Facebook groups!) Where's the fun in getting the answer straight up?-->
+    <!--This of course doesn't apply to Hack Club playtesters. Y'all are just too kind!-->
     <head>
         <link rel="stylesheet" href="style.css">
         <script src="script.js" defer></script>
@@ -11,18 +13,21 @@
         <link rel="preload" as="image" href="https://wallpaperswide.com/download/autumn_forest_3-wallpaper-1280x720.jpg">
         <link rel="preload" as="image" href="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Beech_forest_Molla%2C_Sweden_-_2021.jpg/960px-Beech_forest_Molla%2C_Sweden_-_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20210831181322">
         <link rel="preload" as="image" href="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Beech_and_ferns_in_Gullmarsskogen.jpg/960px-Beech_and_ferns_in_Gullmarsskogen.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20170628121827">
-        <!--Level 10-->
+        <link rel="preload" as="image" href="https://foodtank.com/wp-content/uploads/2015/09/agroforestry-FAO.jpg">
+        <link rel="preload" as="image" href="https://cdn.pixabay.com/photo/2021/11/22/16/46/nature-6816877_1280.jpg">
         <link rel="preload" as="image" href="https://www.arizonahighways.com/sites/default/files/2025-09/1025_Golden.jpg">
+    
     </head>
 
 <!--Title Screen-->
 <div id="title">
     <div class="title1">
         <!--Add credits and stuff to here-->
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Geocaching.svg/960px-Geocaching.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20220809041907" height="100px">
         <h1>Cache Finder!</h1>
         <h2>Developed by Dragonhawk12</h2> <!--Change to "TeamWowza2023" later-->
         <h3>Developed for Hack Club's Terra</h3>
-        <button id="startButton" onclick="showScreen('game1')">Start Game</button>
+        <button id="startButton" onclick="showScreen('preface')">Start Game</button>
             <div class="hackClub">
                 <h4 style="position: fixed; right: 20px; bottom: 190px" >Made for Hack Club's Terra.</h4>
                 <h4 style="position: fixed; right: 20px; bottom: 170px" >Click on the Rat for more info.</h4>
@@ -33,24 +38,38 @@
     </div>
 </div>
 
+<!--Preface-->
+<div id="preface" style="display: none;">
+    <div class="preface">
+        <body>
+        <h1>Welcome to Cache Finder!</h1>
+        <!--cachemania, CC BY-SA 2.0, Flickr-->
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Geocaching_Container_-_Regular.jpg/960px-Geocaching_Container_-_Regular.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260623060211" height="300px">
+        <h2>How the game works:</h2>
+        <h4>You will be presented with 10 levels with one simple objective: find each hidden geocache in each level. Once you find it, click on the cache and it will
+take you to the next level. You might expect each level to get harder as the game progresses, but nope! I couldn't be bothered to do that. Some levels may be easy, while others may be hard. 
+Once you complete all 10 levels, you'll be rewarded with shiny new coordinates to a geocache! Yay! This is also my first dive into HTML and coding; I'm sure
+other Bay Area cachers could make something better. Well, good luck!</h4>
+    <button id="startButton2" onclick="showScreen('game1')">ACTUALLY start game</button>
+        </body>
+    </div>
+</div>
+
 <!--Game-->
 <!--Level 1-->
 <div id="game1" style="display: none;">
     <div class="game1">
         <body onload="loadCache1()">
-            <h1>Level 1: Black Bison Tube</h1>
-            <img id="cache" height="60px" onclick="nextStage1()" class="gamePosition1"/>
-        </body>
+        <h1>Level 1: Black Bison Tube</h1>
+        <img id="cache" height="60px" onclick="nextStage1()" class="gamePosition1"/>
     </div>
 </div>
 
 <!--Level 2-->
 <div id="game2" style="display: none;">
     <div class="game2">
-        <body>
-            <h1>Level 2: Pinecone</h1>
-            <img src="https://makerworld.bblmw.com/makerworld/model/USba6c3118ec5393/863614017/instance/plate_1.png" height="90px" onclick="nextStage2()" class="gamePosition2"/>
-        </body>
+        <h1>Level 2: Pinecone</h1>
+        <img src="https://makerworld.bblmw.com/makerworld/model/USba6c3118ec5393/863614017/instance/plate_1.png" height="90px" onclick="nextStage2()" class="gamePosition2"/>
     </div>
 </div>
 
@@ -58,18 +77,20 @@
 <div id="game3" style="display: none;">
     <div class="gameBird">
         <body onload="loadCache3()">
-            <h1>Level 3: Fake Bird</h1>
-            <img src="https://media.printables.com/media/prints/ff1e753e-2c36-4f06-8194-13823d33a81b/previews/thumbs/inside/1280x960/png/82609aa4-a480-451c-af46-ae98c9592eec.webp" height="70px" onclick="nextStage3()" class="gamePosition3"/>
+        <h1>Level 3: Fake Bird</h1>
+        <img src="https://media.printables.com/media/prints/ff1e753e-2c36-4f06-8194-13823d33a81b/previews/thumbs/inside/1280x960/png/82609aa4-a480-451c-af46-ae98c9592eec.webp" height="70px" onclick="nextStage3()" class="gamePosition3"/>
         </body>
     </div>
 </div>
+
+<!--I see you're still snooping. I like your persistance. I won't give you the coordinates, but feel free to discover this trackable code: ZMT74R. Include the fact you found it here. I want to see how many people tried to CHEAT! I won't hold it against you, I promise. Now, SCRAM!-->
 
 <!--Level 4-->
 <div id="game4" style="display: none;">
     <div class="game4">
         <body>
-            <h1>Level 4: Bird House</h1>
-            <img src="https://static.vecteezy.com/system/resources/previews/050/595/291/non_2x/birdhouse-isolate-on-transparency-background-png.png" height="50px" onclick="nextStage4()" class="gamePosition4"/>
+        <h1>Level 4: Bird House</h1>
+        <img src="https://static.vecteezy.com/system/resources/previews/050/595/291/non_2x/birdhouse-isolate-on-transparency-background-png.png" height="50px" onclick="nextStage4()" class="gamePosition4"/>
         </body>
     </div>
 </div>
@@ -84,6 +105,7 @@
     </div>
 </div>
 
+<!--Level 6-->
 <div id="game6" style="display: none;">
     <div class="game6">
         <body>
@@ -93,6 +115,7 @@
     </div>
 </div>
 
+<!--Level 7-->
 <div id="game7" style="display: none;">
     <div class="game7">
         <body>
@@ -102,54 +125,36 @@
     </div>
 </div>
 
+<!--Level 8-->
+<div id="game8" style="display: none;">
+    <div class="game8">
+        <body>
+            <h1>Level 8: Bucket</h1>
+            <img src="https://www.echoultrasonics.com/wp-content/uploads/2025/01/SX-7-scaled.png" height="70px" onclick="nextStage8()" class="gamePosition8" />    
+        </body>
+    </div>
+</div>
+
+<!--Level 9-->
+<div id="game9" style="display: none;">
+    <div class="game9">
+        <body>
+        <h1>Level 9: Pill Bottle</h1>
+        <img src="https://static.vecteezy.com/system/resources/previews/078/885/097/non_2x/empty-orange-prescription-pill-bottle-with-white-cap-on-transparent-background-free-png.png" height="40px" onclick="nextStage9()" class="gamePosition9" />
+        </body>
+    </div>
+</div>
+
+<!--Level 10-->
 <div id="game10" style="display: none;">
     <div class="game10">
         <body>
             <h1>Level 10: Nano</h1>
-            <img src="https://adventure-caching.de/media/a3/92/6d/1718008617/nano-cache-army-grun-hangend-4552-535517.png?ts=1748002573" height="20px" onclick="nextStage10()" class="gamePosition10"/>
+            <img src="https://adventure-caching.de/media/a3/92/6d/1718008617/nano-cache-army-grun-hangend-4552-535517.png?ts=1748002573" height="25px" onclick="nextStage10()" class="gamePosition10"/>
         </body>
     </div>
 </div>
 
-
-
-<!--https://as1.ftcdn.net/jpg/01/29/33/52/1000_F_129335255_fD515lLtulmscVbbSc7soSInz1UcpZnK.jpg-->
-<!--https://shop.geocaching.com/cdn/shop/files/Micro_Ammo_Can_Container_67701183-dbbd-4ebe-bba5-3a64a3da4715.png?v=1769712519-->
-<!--https://adventure-caching.de/media/a3/92/6d/1718008617/nano-cache-army-grun-hangend-4552-535517.png?ts=1748002573-->
+<!--Ahem... I said GET OUT OF THE SOURCE CODE!!!-->
 
 </html>
-
-
-<!--<div id="game2" style="display: none;">
-    <div class="game2">
-        <body onload="loadCache2()">
-        <h1>Level 2: Ammo Can</h1>
-        <img src="https://tripo-public.tripo3d.ai/studio/project/23b20037-0ab8-41b4-80c9-536760f86a4f/olive-green-military-ammo-box-with-metal-latch-and-carrying-handle.webp" height="50px" onclick="nextStage2()" style="position: fixed; top: 400px; right: 1250px;"/>
-    </div>
-</div>
-
-<div id="game3" style="display: none;">
-    <div class="game3">
-        <body>
-        <h1>Level 3: Bird House</h1>
-        <img src="https://www.barnsintobirdhouses.com/wp-content/uploads/2016/11/Tudor-birdhouse-hero-shot-1.png" height="50px" onclick="nextStage3()" style="position: fixed; top: 400px; right: 100px;"/>
-    </div>
-</div>
-
-<div id="game4" style="display: none;">
-    <div class="gameBird">
-        <body>
-        <h1>Level 4: Fake bird</h1>
-        <img src="https://media.printables.com/media/prints/ff1e753e-2c36-4f06-8194-13823d33a81b/previews/thumbs/inside/1280x960/png/82609aa4-a480-451c-af46-ae98c9592eec.webp" height="50px" onclick="nextStage4()" style="position: fixed; top: 840px; right: 1240px;"/>
-    </div>
-</div>
-
-<div id="game5" style="display: none;">
-    <div class="game5">
-        <body>
-        <h1>Level 5: Test</h1>
-        <img src="https://www.gagb.org.uk/assets/images/med-cache-label.png" height="100px" onclick="nextStage5()" style="position: fixed; top: 200px; right: 1400px;"> 
-        </body>
-    </div>
-</div>
-</html>-->
