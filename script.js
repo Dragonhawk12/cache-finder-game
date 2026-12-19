@@ -31,6 +31,9 @@ function showScreen(screenId) {
     document.getElementById('game16').style.display = 'none';
     document.getElementById('game17').style.display = 'none';
     document.getElementById('game18').style.display = 'none';
+    document.getElementById('game19').style.display = 'none';
+    document.getElementById('game20').style.display = 'none';
+   
     // Show the selected screen
     document.getElementById(screenId).style.display = 'block';
   }
@@ -158,4 +161,22 @@ function nextStage1() {
     alert('You found it! Go on to the next!')
 
     showScreen('game19');
+  }
+
+  //Stage 19 - 20
+  function nextStage19() {
+    alert('You found it! Go on to the next!')
+
+    showScreen('game20');
+  }
+
+  //Stage 20 - 21
+  function nextStage20() {
+    alert('You found the LAST CACHE! Go get your hard-earned coordinates!')
+
+    showScreen('endScreen');
+  }
+
+  function showCoordinates() {
+    alert('Coordinates: XXXXX')
   }

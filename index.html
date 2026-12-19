@@ -5,6 +5,7 @@
     <head>
         <link rel="stylesheet" href="style.css">
         <script src="script.js" defer></script>
+        <script src="https://cdn.jsdelivr.net/gh/ncase/nutshell/nutshell.js"></script>
 
         <link rel="preload" as="image" href="https://wallpapers.com/images/featured/forest-desktop-xcetc4lf7kad6o5x.jpg">
         <link rel="preload" as="image" href="https://4kwallpapers.com/images/wallpapers/autumn-forest-woods-trees-fall-seasons-colourful-foliage-2560x1440-5691.jpg">
@@ -24,6 +25,9 @@
         <link rel="preload" as="image" href="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Bialowieza_National_Park_in_Poland0029.JPG/1280px-Bialowieza_National_Park_in_Poland0029.JPG">
         <link rel="preload" as="image" href="https://images.pexels.com/photos/35196996/pexels-photo-35196996/free-photo-of-tranquil-snow-covered-winter-forest-landscape.jpeg">
         <link rel="preload" as="image" href="https://i.ytimg.com/vi/ezSSjHGKAl8/maxresdefault.jpg">
+        <link rel="preload" as="image" href="https://images.pexels.com/photos/11185515/pexels-photo-11185515.jpeg">
+        <link rel="preload" as="image" href="https://images.pexels.com/photos/6046931/pexels-photo-6046931.jpeg">
+
     </head>
 
 <!--Title Screen-->
@@ -51,11 +55,11 @@
         <h1>Welcome to Cache Finder!</h1>
         <!--cachemania, CC BY-SA 2.0, Flickr-->
         <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Geocaching_Container_-_Regular.jpg/960px-Geocaching_Container_-_Regular.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260623060211" height="300px">
-        <h2>How the game works:</h2>
-        <h4>You will be presented with 10 levels with one simple objective: find each hidden geocache in each level. <br/> Once you find it, click on the cache and it will
+        <h2 id="HowTheGameWorks">How the game works:</h2>
+        <p>You will be presented with 10 levels with one simple objective: find each hidden geocache in each level. <br/> Once you find it, click on the cache and it will
 take you to the next level. You might expect each level to get harder as the game progresses, but nope! I couldn't be bothered to do that. <br/> Some levels may be easy, while others may be hard. 
 Once you complete all 10 levels, you'll be rewarded with shiny new coordinates to a geocache! Yay! <br/> This is also my first dive into HTML and coding; I'm sure
-other Bay Area cachers could make something better. <br /> Well, good luck!</h4>
+other Bay Area cachers could make something better. <br /> Well, good luck!</h4> <br />
     <button id="startButton2" onclick="showScreen('game1')">ACTUALLY start game</button>
     </div>
 </div>
@@ -216,8 +220,42 @@ other Bay Area cachers could make something better. <br /> Well, good luck!</h4>
         <img src="https://i.imgur.com/8AudzS1.png" height="40px" onclick="nextStage18()" class="gamePosition18" />
     </div>
 </div>
-<!--https://res.cloudinary.com/dtz0urit6/image/upload/v1797654161/cloudinary-tools-uploads/tst5cdy4swqp4yo0gcwg.png-->
 
+<!--Level 19-->
+<div id="game19" style="display: none;">
+    <div class="game19">
+        <h1>Level 19: Fake Insect</h1>
+        <img src="https://i.imgur.com/2C8hbyn.png" height="50px" onclick="nextStage19()" class="gamePosition19" />
+    </div>
+</div>
+
+<!--Level 20-->
+<div id="game20" style="display: none;">
+    <div class="game20">
+        <h1>Level 20: Betty Tube</h1>
+        <img src="https://i.imgur.com/K2muISY.png" height="50px" onclick="nextStage20()" class="gamePosition20" />
+    </div>
+</div>
+
+<!--Ending-->
+<div id="endScreen" style="display: none;">
+    <div class="endScreen">
+        <img src="https://assets.streamlinehq.com/image/private/w_512,h_512,ar_1/f_auto/v1/icons/4/party-popper-b2eafvlxe4kgigao1vwxa.png/party-popper-xoiuf1cz33hdq18p1c6a.png" height="200px" />
+        <h1>You found all the caches!</h1>
+        <h2>Please click on the red button below to get the coordinates</h2>
+        <img src="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f534.png" onclick="showCoordinates()" height="100px" />
+        <br />
+        <h2>:Click for Credits</h2>
+        <p>Game made by: Dragonhawk12/TeamWowza2023 <br/>
+		Game built upon from: @ad510 and @qmogh's <a href="https://workshops.hackclub.com/find_bigfoot/">"Fing Bigfoot" Hack Club workshop</a> <br />
+		Game tested by: Geocachers AutumnExists and Sneakleeches, Hack Club members ajay (if you'd like to be credited, please message me on Slack!) <br /> <br />
+		Images licensed under a Creative Commons License: <br />
+		Preface image by <a href="https://www.flickr.com/photos/mycachemania/3988147164">Cachemania on Flickr</a>,<a href="https://creativecommons.org/licenses/by-sa/2.0/deed.en"> CC BY-SA 2.0</a> <br />
+		Level 6 background by <a href="https://commons.wikimedia.org/wiki/File:Beech_forest_Molla,_Sweden_-_2021.jpg">Vitaly Replin on Wikimedia Commons</a>,<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a><br />
+		Level 16 background by <a href="https://commons.wikimedia.org/wiki/File:Bialowieza_National_Park_in_Poland0029.JPG">Jacek Karczmarz on Wikimedia Commons</a>,<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.en"> CC BY-SA 3.0 </a> <br />
+        This "Nutshell" by <a href="https://ncase.me/nutshell/#WhatIsNutshell">Nicky Case</a>
+    </div>
+</div>
 
 <!--Ahem... I said GET OUT OF THE SOURCE CODE!!!-->
 

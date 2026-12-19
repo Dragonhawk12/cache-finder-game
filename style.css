@@ -342,3 +342,47 @@
     bottom: 18%;
     right: 57%;
 }
+
+.game19 {
+    background-image: url(https://images.pexels.com/photos/11185515/pexels-photo-11185515.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: left;
+    color: aliceBlue;
+}
+
+.gamePosition19 {
+    position: fixed;
+    bottom: 40%;
+    right: 20%;
+}
+
+.game20 {
+    background-image: url(https://images.pexels.com/photos/6046931/pexels-photo-6046931.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: left;
+    color: aliceBlue;
+}
+
+.gamePosition20 {
+    position: fixed;
+    top: 30%;
+    left: 20%;
+}
+
+.endScreen {
+    background-color:honeydew;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: center;
+}
