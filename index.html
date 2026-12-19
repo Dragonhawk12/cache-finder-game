@@ -16,7 +16,14 @@
         <link rel="preload" as="image" href="https://foodtank.com/wp-content/uploads/2015/09/agroforestry-FAO.jpg">
         <link rel="preload" as="image" href="https://cdn.pixabay.com/photo/2021/11/22/16/46/nature-6816877_1280.jpg">
         <link rel="preload" as="image" href="https://www.arizonahighways.com/sites/default/files/2025-09/1025_Golden.jpg">
-    
+        <link rel="preload" as="image" href="https://cdn.pixabay.com/photo/2022/11/09/14/13/forest-7580700_1280.jpg">
+        <link rel="preload" as="image" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsZVzqPcOj3A8924ZIhC8cBHpjQ8aAkZkth74cDFGc0TqGaH28H0VrcAau&s=10">
+        <link rel="preload" as="image" href="https://aboutmurals.ca/wp-content/uploads/2021/09/Gray-Forest-Wallpaper-About-Murals.jpg">
+        <link rel="preload" as="image" href="https://parks.michigancityin.gov/wp-content/uploads/2025/02/IMG_1942-1-scaled-1.jpg">
+        <link rel="preload" as="image" href="https://images.pexels.com/photos/18027327/pexels-photo-18027327/free-photo-of-pine-trees-trunks-in-dense-forest.jpeg">
+        <link rel="preload" as="image" href="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Bialowieza_National_Park_in_Poland0029.JPG/1280px-Bialowieza_National_Park_in_Poland0029.JPG">
+        <link rel="preload" as="image" href="https://images.pexels.com/photos/35196996/pexels-photo-35196996/free-photo-of-tranquil-snow-covered-winter-forest-landscape.jpeg">
+        <link rel="preload" as="image" href="https://i.ytimg.com/vi/ezSSjHGKAl8/maxresdefault.jpg">
     </head>
 
 <!--Title Screen-->
@@ -41,17 +48,15 @@
 <!--Preface-->
 <div id="preface" style="display: none;">
     <div class="preface">
-        <body>
         <h1>Welcome to Cache Finder!</h1>
         <!--cachemania, CC BY-SA 2.0, Flickr-->
         <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Geocaching_Container_-_Regular.jpg/960px-Geocaching_Container_-_Regular.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260623060211" height="300px">
         <h2>How the game works:</h2>
-        <h4>You will be presented with 10 levels with one simple objective: find each hidden geocache in each level. Once you find it, click on the cache and it will
-take you to the next level. You might expect each level to get harder as the game progresses, but nope! I couldn't be bothered to do that. Some levels may be easy, while others may be hard. 
-Once you complete all 10 levels, you'll be rewarded with shiny new coordinates to a geocache! Yay! This is also my first dive into HTML and coding; I'm sure
-other Bay Area cachers could make something better. Well, good luck!</h4>
+        <h4>You will be presented with 10 levels with one simple objective: find each hidden geocache in each level. <br/> Once you find it, click on the cache and it will
+take you to the next level. You might expect each level to get harder as the game progresses, but nope! I couldn't be bothered to do that. <br/> Some levels may be easy, while others may be hard. 
+Once you complete all 10 levels, you'll be rewarded with shiny new coordinates to a geocache! Yay! <br/> This is also my first dive into HTML and coding; I'm sure
+other Bay Area cachers could make something better. <br /> Well, good luck!</h4>
     <button id="startButton2" onclick="showScreen('game1')">ACTUALLY start game</button>
-        </body>
     </div>
 </div>
 
@@ -60,7 +65,7 @@ other Bay Area cachers could make something better. Well, good luck!</h4>
 <div id="game1" style="display: none;">
     <div class="game1">
         <body onload="loadCache1()">
-        <h1>Level 1: Black Bison Tube</h1>
+        <h1>Level 1: Bison Tube</h1>
         <img id="cache" height="60px" onclick="nextStage1()" class="gamePosition1"/>
     </div>
 </div>
@@ -68,7 +73,7 @@ other Bay Area cachers could make something better. Well, good luck!</h4>
 <!--Level 2-->
 <div id="game2" style="display: none;">
     <div class="game2">
-        <h1>Level 2: Pinecone</h1>
+        <h1>Level 2: Fake Pinecone</h1>
         <img src="https://makerworld.bblmw.com/makerworld/model/USba6c3118ec5393/863614017/instance/plate_1.png" height="90px" onclick="nextStage2()" class="gamePosition2"/>
     </div>
 </div>
@@ -79,7 +84,6 @@ other Bay Area cachers could make something better. Well, good luck!</h4>
         <body onload="loadCache3()">
         <h1>Level 3: Fake Bird</h1>
         <img src="https://media.printables.com/media/prints/ff1e753e-2c36-4f06-8194-13823d33a81b/previews/thumbs/inside/1280x960/png/82609aa4-a480-451c-af46-ae98c9592eec.webp" height="70px" onclick="nextStage3()" class="gamePosition3"/>
-        </body>
     </div>
 </div>
 
@@ -91,7 +95,6 @@ other Bay Area cachers could make something better. Well, good luck!</h4>
         <body>
         <h1>Level 4: Bird House</h1>
         <img src="https://static.vecteezy.com/system/resources/previews/050/595/291/non_2x/birdhouse-isolate-on-transparency-background-png.png" height="50px" onclick="nextStage4()" class="gamePosition4"/>
-        </body>
     </div>
 </div>
 
@@ -111,7 +114,6 @@ other Bay Area cachers could make something better. Well, good luck!</h4>
         <body>
             <h1>Level 6: Ammo Can</h1>
             <img src="https://media.velocityammosales.com/wp-content/uploads/2023/08/50calcan.png" height="50px" onclick="nextStage6()" class="gamePosition6" />
-        </body>
     </div>
 </div>
 
@@ -119,9 +121,8 @@ other Bay Area cachers could make something better. Well, good luck!</h4>
 <div id="game7" style="display: none;">
     <div class="game7">
         <body>
-            <h1>Level 7: Green Bison Tube</h1>
+            <h1>Level 7: Bison Tube #2</h1>
             <img src="https://spacecoastgeostore.com/cdn/shop/files/1000016404-removebg-preview_480x480.png?v=1712783099" height="50px" onclick="nextStage7()" class="gamePosition7" />    
-        </body>
     </div>
 </div>
 
@@ -131,17 +132,14 @@ other Bay Area cachers could make something better. Well, good luck!</h4>
         <body>
             <h1>Level 8: Bucket</h1>
             <img src="https://www.echoultrasonics.com/wp-content/uploads/2025/01/SX-7-scaled.png" height="70px" onclick="nextStage8()" class="gamePosition8" />    
-        </body>
     </div>
 </div>
 
 <!--Level 9-->
 <div id="game9" style="display: none;">
     <div class="game9">
-        <body>
         <h1>Level 9: Pill Bottle</h1>
         <img src="https://static.vecteezy.com/system/resources/previews/078/885/097/non_2x/empty-orange-prescription-pill-bottle-with-white-cap-on-transparent-background-free-png.png" height="40px" onclick="nextStage9()" class="gamePosition9" />
-        </body>
     </div>
 </div>
 
@@ -151,9 +149,75 @@ other Bay Area cachers could make something better. Well, good luck!</h4>
         <body>
             <h1>Level 10: Nano</h1>
             <img src="https://adventure-caching.de/media/a3/92/6d/1718008617/nano-cache-army-grun-hangend-4552-535517.png?ts=1748002573" height="25px" onclick="nextStage10()" class="gamePosition10"/>
-        </body>
     </div>
 </div>
+
+<!--Level 11-->
+<div id="game11" style="display: none;">
+    <div class="game11">
+        <h1>Level 11: Bird House #2</h1>
+        <img src="https://vermontbowl.com/cdn/shop/files/9AD6F0E0-D7E9-44E9-9FBF-4B5BFA42C711.png?v=1732483907" height="50px" onclick="nextStage11()" class="gamePosition11" />
+    </div>
+</div>
+
+<!--Level 12-->
+<div id="game12" style="display: none;">
+    <div class="game12">
+        <h1>Level 12: Nano #2</h1>
+        <img src="https://adventure-caching.de/media/63/76/f0/1718008615/nano_gr-n.png?ts=1748002571" height="25px" onclick="nextStage12()" class="gamePosition12" />
+    </div>
+</div>
+
+<!--Level 13--> 
+<div id="game13" style="display: none;">
+    <div class="game13">
+        <h1>Level 13: Mint Tin</h1>
+        <img src="https://s3.amazonaws.com/files.thegamecrafter.com/ee1963cbf5db5a4f3e6fb145bee14dec6dc48326" height="50px" onclick="nextStage13()" class="gamePosition13"/>
+    </div>
+</div>
+
+<!--Level 14-->
+<div id="game14" style="display: none;">
+    <div class="game14">
+        <h1>Level 14: Film Canister</h1>
+        <img src="https://static.vecteezy.com/system/resources/previews/080/370/069/non_2x/black-film-canister-with-gray-lid-isolated-on-transparent-background-png.png" height="50px" onclick="nextStage14()" class="gamePosition14" />
+    </div>
+</div>
+
+<!--Level 15-->
+<div id="game15" style="display: none;">
+    <div class="game15">
+        <h1>Level 15: Old Medicine Bottle</h1>
+        <img src="https://colemans.com/media/catalog/product/cache/12f5c25772a02d87671110b75ef67612/4/5/4573-2.webp" height="50px" onclick="nextStage15()" class="gamePosition15" />
+    </div>
+</div>
+
+<!--Level 16-->
+<!--Jacek Karczmarz, CC BY-SA 3.0, Wikimedia Commons-->
+<div id="game16" style="display: none;">
+    <div class="game16">
+        <h1>Level 16: Stelvin Capsule</h1>
+        <img src="https://www.waterloocontainer.com/wp-content/uploads/2022/05/Green-Bright.png" height="50px" onclick="nextStage16()" class="gamePosition16" />
+    </div>
+</div>
+
+<!--Level 17-->
+<div id="game17" style="display: none;">
+    <div class="game17">
+        <h1>Level 17: Cap and Cap</h1>
+        <img src="https://spacecoastgeostore.com/cdn/shop/products/IMG_20200721_143321_480x-removebg-preview_360x.png?v=1606278045" height="50px" onclick="nextStage17()" class="gamePosition17" />
+    </div>
+</div>
+
+<!--Level 18-->
+<div id="game18" style="display: none;">
+    <div class="game18">
+        <h1>Level 18: Fake Golfball</h1>
+        <img src="https://i.imgur.com/8AudzS1.png" height="40px" onclick="nextStage18()" class="gamePosition18" />
+    </div>
+</div>
+<!--https://res.cloudinary.com/dtz0urit6/image/upload/v1797654161/cloudinary-tools-uploads/tst5cdy4swqp4yo0gcwg.png-->
+
 
 <!--Ahem... I said GET OUT OF THE SOURCE CODE!!!-->
 

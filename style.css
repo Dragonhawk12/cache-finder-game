@@ -1,6 +1,7 @@
 
 
 .title1 {
+    margin: 0;
     background-color: honeydew;
     background-size: cover;
     background-attachment: fixed;
@@ -33,6 +34,7 @@
 }
 
 .game1 {
+    margin: 0;
     background-image: url('https://wallpapers.com/images/featured/forest-desktop-xcetc4lf7kad6o5x.jpg'); 
     background-repeat: no-repeat;
     background-size: cover;
@@ -203,4 +205,140 @@
     position: fixed;
     bottom: 40%;
     right: 20%;
+}
+
+.game11 {
+    background-image: url(https://cdn.pixabay.com/photo/2022/11/09/14/13/forest-7580700_1280.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: left;
+    color: aliceblue;
+}
+
+.gamePosition11 {
+    position: fixed;
+    top: 20%;
+    right: 30%;
+}
+
+.game12 {
+    background-image: url(https://biodt.eu/sites/default/files/2024-09/Forest%20Biodiversity%20Dynamics.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: left;
+    color: aliceBlue;
+}
+
+.gamePosition12 {
+    position: fixed;
+    bottom: 18%;
+    left: 18%;
+}
+
+.game13 {
+    background-image: url(https://aboutmurals.ca/wp-content/uploads/2021/09/Gray-Forest-Wallpaper-About-Murals.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: left;
+    color: aliceBlue;
+}
+
+.gamePosition13 {
+    position: fixed;
+    bottom: 10%;
+    right: 30%;
+}
+
+.game14 {
+    background-image: url(https://parks.michigancityin.gov/wp-content/uploads/2025/02/IMG_1942-1-scaled-1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: left;
+    color: aliceblue;
+}
+
+.gamePosition14 {
+    position: fixed;
+    bottom: 5%;
+    left: 20%;
+}
+
+.game15 {
+    background-image: url(https://images.pexels.com/photos/18027327/pexels-photo-18027327/free-photo-of-pine-trees-trunks-in-dense-forest.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: left;
+    color: aliceBlue;
+}
+
+.gamePosition15 {
+    position: fixed;
+    bottom: 10%;
+    right: 17%;
+}
+
+.game16 {
+    background-image: url(https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Bialowieza_National_Park_in_Poland0029.JPG/1280px-Bialowieza_National_Park_in_Poland0029.JPG);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: left;
+    color: aliceBlue;
+}
+
+.gamePosition16 {
+    position: fixed;
+    bottom: 39%;
+    left: 20%;
+}
+
+.game17 {
+    background-image: url(https://images.pexels.com/photos/35196996/pexels-photo-35196996/free-photo-of-tranquil-snow-covered-winter-forest-landscape.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: left;
+    color: rgb(0, 0, 0);
+}
+
+.gamePosition17 {
+    position: fixed;
+    top: 50%;
+    left: 20%;
+}
+
+.game18 {
+    background-image: url(https://i.ytimg.com/vi/ezSSjHGKAl8/maxresdefault.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: left;
+    color: aliceBlue;
+}
+
+.gamePosition18 {
+    position: fixed;
+    bottom: 18%;
+    right: 57%;
 }

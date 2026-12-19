@@ -22,16 +22,18 @@ function showScreen(screenId) {
     document.getElementById('game7').style.display = 'none';
     document.getElementById('game8').style.display = 'none';
     document.getElementById('game9').style.display = 'none';
+    document.getElementById('game10').style.display = 'none';
+    document.getElementById('game11').style.display = 'none';
+    document.getElementById('game12').style.display = 'none';
+    document.getElementById('game13').style.display = 'none';
+    document.getElementById('game14').style.display = 'none';
+    document.getElementById('game15').style.display = 'none';
+    document.getElementById('game16').style.display = 'none';
+    document.getElementById('game17').style.display = 'none';
+    document.getElementById('game18').style.display = 'none';
     // Show the selected screen
     document.getElementById(screenId).style.display = 'block';
   }
-
-  function loadPlease() {
-    window.addEventListener('load', () => {
-      document.getElementById('game1').classList.add('loaded');
-    });
-  }
-  
 
   //Stage 1 - 2
 function nextStage1() {
@@ -95,8 +97,65 @@ function nextStage1() {
     showScreen('game10');
   }
 
+  //Stage 10 - 11
   function nextStage10 () {
-    alert('You found your final cache!')
+    alert('You found it! Go on to the next!')
 
-    //showScreen('finalPage');
+    showScreen('game11');
+  }
+
+  //Stage 11 - 12
+  function nextStage11 () {
+    alert('You found it! Go on to the next!')
+
+    showScreen('game12');
+  }
+
+  //Stage 12 - 13
+  function nextStage12 () {
+    alert('You found it! Go on to the next!')
+
+    showScreen('game13');
+  }
+
+  //Stage 13 - 14
+  function nextStage13() {
+    alert('You found it! Go on to the next!')
+
+    showScreen('game14');
+  }
+
+  //Stage 14 - 15
+  function nextStage14() {
+    alert('You found it! Go on to the next!')
+
+    showScreen('game15');
+  }
+
+  //Stage 15 - 16
+  function nextStage15() {
+    alert('You found it! Go on to the next!')
+
+    showScreen('game16');
+  }
+
+  //Stage 16 - 17
+  function nextStage16() {
+    alert('You found it! Go on to the next!')
+
+    showScreen('game17');
+  }
+
+  //Stage 17 - 18
+  function nextStage17() {
+    alert('You found it! Go on to the next!')
+
+    showScreen('game18');
+  }
+
+  //Stage 18 - 19
+  function nextStage18() {
+    alert('You found it! Go on to the next!')
+
+    showScreen('game19');
   }
